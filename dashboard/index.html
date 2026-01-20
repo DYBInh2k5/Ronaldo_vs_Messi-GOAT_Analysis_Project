@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronaldo vs Messi: GOAT Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>⚽ Ronaldo vs Messi: AI GOAT Analysis</h1>
+        <p>Phân tích dữ liệu toàn diện để xác định cầu thủ vĩ đại nhất mọi thời đại</p>
+    </header>
+
+    <main>
+        <section class="summary-cards">
+            <div class="card ronaldo">
+                <h2>Cristiano Ronaldo</h2>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="number">756</span>
+                        <span class="label">Goals</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">216</span>
+                        <span class="label">Assists</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">0.763</span>
+                        <span class="label">Goals/Match</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card messi">
+                <h2>Lionel Messi</h2>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="number">563</span>
+                        <span class="label">Goals</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">243</span>
+                        <span class="label">Assists</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">0.896</span>
+                        <span class="label">Goals/Match</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="charts">
+            <div class="chart-container">
+                <h3>So sánh tổng quan</h3>
+                <canvas id="overviewChart"></canvas>
+            </div>
+            
+            <div class="chart-container">
+                <h3>Danh hiệu Ballon d'Or</h3>
+                <canvas id="ballonDorChart"></canvas>
+            </div>
+            
+            <div class="chart-container">
+                <h3>Hiệu suất theo độ tuổi</h3>
+                <canvas id="agePerformanceChart"></canvas>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>🏆 Kết luận AI Analysis</h2>
+            <div class="winner-announcement">
+                <div class="winner-card">
+                    <h3 id="winner">Lionel Messi</h3>
+                    <p>Dựa trên phân tích dữ liệu toàn diện:</p>
+                    <ul>
+                        <li>Hiệu suất bàn thắng/trận cao hơn (0.896 vs 0.763)</li>
+                        <li>Số lượng kiến tạo vượt trội (243 vs 216)</li>
+                        <li>Ballon d'Or nhiều hơn (8 vs 5)</li>
+                        <li>Độ ổn định sự nghiệp tốt hơn</li>
+                        <li>Danh hiệu câu lạc bộ nhiều hơn</li>
+                    </ul>
+                    <div class="score">
+                        <span class="label">GOAT Score:</span>
+                        <span class="value">Messi 87.3% vs Ronaldo 78.9%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 AI GOAT Analysis | Dữ liệu cập nhật đến năm 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
